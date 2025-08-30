@@ -1,0 +1,12 @@
+.env
+.venv
+.DS_Store
+.idea
+.vscode
+.pytest_cache
+.coverage
+.coverage.*
+.coverage.*.*
+.coverage.*.*.*
+__pycache__/
+mercury_markets.log
